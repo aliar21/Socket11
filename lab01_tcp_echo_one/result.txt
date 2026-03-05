@@ -1,0 +1,20 @@
+alex@alex-VirtualBox:~/socket$ cd ~/socket/lab01_tcp_echo_one
+alex@alex-VirtualBox:~/socket/lab01_tcp_echo_one$ python3 server
+python3: can't open file '/home/alex/socket/lab01_tcp_echo_one/server': [Errno 2] No such file or directory
+alex@alex-VirtualBox:~/socket/lab01_tcp_echo_one$ python3 server.py 
+Сервер запущен на 127.0.0.1:9090, ожидание подключения...
+Подключился клиент ('127.0.0.1', 59078)
+Получено: Hello, server!
+Сервер завершил работу.
+alex@alex-VirtualBox:~/socket/lab01_tcp_echo_one$ 
+
+
+/////////////////////
+
+alex@alex-VirtualBox:~$ cd ~/socket/lab01_tcp_echo_one
+alex@alex-VirtualBox:~/socket/lab01_tcp_echo_one$ python3 client.py 
+Отправлено: Hello, server!
+Получено от сервера: Hello, server!
+alex@alex-VirtualBox:~/socket/lab01_tcp_echo_one$
+
+

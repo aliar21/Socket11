@@ -1,0 +1,16 @@
+alex@alex-VirtualBox:~/socket$ cd lab02_tcp_echo_reusable/
+alex@alex-VirtualBox:~/socket/lab02_tcp_echo_reusable$ python3 server.py 
+Сервер запущен, ожидание подключений...
+Новый клиент: ('127.0.0.1', 60176)
+Получено: Hello, server!
+Клиент ('127.0.0.1', 60176) отключён
+
+////////////////////////////
+
+alex@alex-VirtualBox:~/socket$ cd lab02_tcp_echo_reusable/
+alex@alex-VirtualBox:~/socket/lab02_tcp_echo_reusable$ python3 client.py 
+Отправлено: Hello, server!
+Получено от сервера: Hello, server!
+alex@alex-VirtualBox:~/socket/lab02_tcp_echo_reusable$ 
+
+
